@@ -1,0 +1,16 @@
+# Proxy credentials
+proxy.conf
+*-proxy.conf
+*.conf
+.env
+
+# Personal launch scripts (IPs, paths, hostname): name them *.local.sh
+*.local.sh
+start.sh
+
+# Container home directories: Claude login, keyring, AdGuard config
+/home/
+/claude-home/
+/claude-container-home/
+.adguard-vpn-config/
+.container-mac
